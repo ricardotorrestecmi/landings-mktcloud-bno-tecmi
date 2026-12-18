@@ -1,0 +1,34 @@
+/* ==========================================================================
+   ESPECIALIDADES — 6 clones de "Especialidad en Educacion Inicial y Media
+   Superior".  Tarea ClickUp 1dfq9k6813g.
+
+   PEGAR AL FINAL del CSS publicado (mkt-admisiones.tecmilenio.mx/posgrados-css).
+   NO reemplazar el archivo: el publicado tiene 40 landings, varias construidas
+   directo en Marketing Cloud que no existen en el repo. Subir el del repo
+   encima las borraria.
+
+   Las seis paginas no duplican el bloque de la landing original: su <body>
+   lleva esa clase como base y encima la suya. Lo unico que cambia entre una y
+   otra es la foto del hero, que es lo que se define aqui.
+
+   Las fotos son las de la maestria hermana de cada especialidad, ya subidas al
+   CDN. Para cambiar una basta sustituir la URL de su linea.
+   ========================================================================== */
+
+/* Especialidad en Regulación Ambiental y Seguridad Operacional */
+body.lp-especialidad-en-regulacion-ambiental-y-seguridad-operacional .hero { --hero-image: url("https://image.admisiones.tecmilenio.mx/lib/fe2811747364057b7d1d70/m/1/43b87e77-8acf-49bc-a81f-e51f8cc60c03.jpg"); }
+
+/* Especialidad en Calidad y Productividad */
+body.lp-especialidad-en-calidad-y-productividad .hero { --hero-image: url("https://image.admisiones.tecmilenio.mx/lib/fe2811747364057b7d1d70/m/1/2475938d-fa18-451e-b471-36050018e552.jpg"); }
+
+/* Especialidad en Logística */
+body.lp-especialidad-en-logistica .hero { --hero-image: url("https://image.admisiones.tecmilenio.mx/lib/fe2811747364057b7d1d70/m/1/d5483dba-281d-4b29-b150-60d6611e4993.jpg"); }
+
+/* Especialidad en Mercadotecnia */
+body.lp-especialidad-en-mercadotecnia .hero { --hero-image: url("https://image.admisiones.tecmilenio.mx/lib/fe2811747364057b7d1d70/m/1/d1c5542c-b88a-48fd-9efc-fe0430572389.png"); }
+
+/* Especialidad en Analítica de Datos Empresariales */
+body.lp-especialidad-en-analitica-de-datos-empresariales .hero { --hero-image: url("https://image.admisiones.tecmilenio.mx/lib/fe2811747364057b7d1d70/m/1/f6a8f379-225c-442a-af18-1b657ecd84ff.jpg"); }
+
+/* Especialidad en Negocios Internacionales */
+body.lp-especialidad-en-negocios-internacionales .hero { --hero-image: url("https://image.admisiones.tecmilenio.mx/lib/fe2811747364057b7d1d70/m/1/b64b6dd4-9db0-4dda-ad1b-78477e9395f3.jpg"); }
